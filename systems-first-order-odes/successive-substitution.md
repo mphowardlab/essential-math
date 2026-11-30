@@ -152,15 +152,21 @@ for $c_B$ through **successive substitution**. Solving $c_A$ first removed an
 unknown from our expression for $c_B$, which allowed us to evaluate $c_B$ as a
 function of *t*.
 
-```{trythis}
+````{trythis}
+The graph below shows the reactant concentrations as the reaction progresses.
+
+```{anywidget} ./_widgets/reaction-network.mjs
+:css: /_styles/widget.css
+```
+
 Suppose there is an unknown side reaction occurring.
 \begin{equation}
 {\rm C} \xrightarrow{k_3} {\rm A}
 \end{equation}
 How would that affect the graph above (assuming $k_1=k_2=k_3$)?
-How would the presence of the side reaction affect how we solve the problem?
+How would the presence of the side reaction affect how we solve the problem analytically?
 Could we still use successive substitution?
-```
+````
 
 ## Skill builder problems
 
