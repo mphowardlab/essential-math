@@ -17,7 +17,7 @@ Let's guess a solution of the form:
 Substituting in the ODE:
 
 \begin{align}
-\lambda e^{\lambda t} \vv{x} &= \vv{A} e^{\lambda t}\\
+\lambda e^{\lambda t} \vv{x} &= \vv{A} \vv{x} e^{\lambda t}\\
 \lambda \vv{x} &= \vv{A} \vv{x}
 \end{align}
 
@@ -97,7 +97,7 @@ k_2 x_2 + k_1 x_3 &= 0 \\
 with $x_3$ free. Taking $x_3 = 1$ gives
 
 \begin{equation}
-\vv{x}_1 = \begin{bmatrix} \dfrac{-k_2 - k_1}{k_2} \\ \dfrac{-k_1}{k_2} \\ 1 \end{bmatrix}
+\vv{x}_1 = \begin{bmatrix} -\dfrac{k_2 - k_1}{k_2} \\ \dfrac{-k_1}{k_2} \\ 1 \end{bmatrix}
 \end{equation}
 
 Next, we will solve with $\lambda_2 = -k_2$, which gives:
@@ -134,7 +134,7 @@ Hence, the general solution is
 
 \begin{equation}
 \vv{c} = a_1 e^{-k_1t} \begin{bmatrix}
-\dfrac{-k_2 - k_1}{k_2} \\ \dfrac{-k_1}{k_2} \\ 1 \end{bmatrix}  +
+-\dfrac{k_2 - k_1}{k_2} \\ \dfrac{-k_1}{k_2} \\ 1 \end{bmatrix}  +
 a_2 e^{-k_2t} \begin{bmatrix} 0 \\ -1 \\ 1 \end{bmatrix} +
 a_3 e^{0 t} \begin{bmatrix} 0\\ 0 \\ 1 \end{bmatrix}
 \end{equation}
@@ -143,7 +143,7 @@ Now, we apply the initial condition:
 
 \begin{align}
 \begin{bmatrix}
-\dfrac{-k_2 - k_1}{k_2} & 0 & 0 \\
+-\dfrac{k_2 - k_1}{k_2} & 0 & 0 \\
 \dfrac{-k_1}{k_2} & -1 & 0 \\
 1 & 1 & 1
 \end{bmatrix}
@@ -165,7 +165,7 @@ Finally, substitute these constants into the general solution and add across
 the rows to obtain solutions for each concentration:
 
 \begin{align}
-c_{\rm A}(t) &= a_1e^{-k_1t}\frac{-k_2-k_1}{k_2} = c_{{\rm A},0}e^{-k_1t}  \\
+c_{\rm A}(t) &= -a_1e^{-k_1t}\frac{k_2-k_1}{k_2} = c_{{\rm A},0}e^{-k_1t}  \\
 c_{\rm B}(t) &= a_1e^{-k_1t}\frac{-k_1}{k_2} - a_2e^{-k_2t} \\
   &= c_{{\rm A},0}\frac{k_1}{k_2 - k_1}(e^{-k_1t} - e^{-k_2t}) \\
   c_{\rm C}(t) &= a_1e^{-k_1t} + a_2e^{-k_2t} + a_3 \\
@@ -363,7 +363,7 @@ will focus our discussion on only 2 x 2 systems.
   \vv{A} = \begin{bmatrix}a & b \\ c & d\end{bmatrix}
   \end{equation}
 
-  The orbit is clockwise if $b > c$ and counterclockwise if $c < b$.
+  The orbit is clockwise if $b < c$ and counterclockwise if $c < b$.
 
 - If the eigenvalues are real and repeated, $\lambda_1 = \lambda_2$:
 
@@ -513,7 +513,7 @@ or
 
 \begin{align}
 y_1 & =\frac{1}{2}(e^{6t}+e^{-6t}) \\
-y_2 &= e^{6t}+e^{-6t}
+y_2 &= e^{6t}-e^{-6t}
 \end{align}
 
 The critical point is a saddle because the eigenvalues are real and
@@ -719,7 +719,7 @@ so $c_1 = 1/(2i) = -i/2$ and $c_2 = -1/(2i) = i/2$. Hence,
 \begin{equation}
 \vv{y} = e^{2t} \Biggl(
     - \frac{i}{2} e^{2it} \begin{bmatrix} i \\ 1 \end{bmatrix}
-    + \frac{i}{2} e{-2it} \begin{bmatrix} -i\\ 1 \end{bmatrix} \Biggr)
+    + \frac{i}{2} e^{-2it} \begin{bmatrix} -i\\ 1 \end{bmatrix} \Biggr)
 \end{equation}
 
 Simplifying using Euler's identity $e^{ix} = \cos x + i \sin x$ and adding

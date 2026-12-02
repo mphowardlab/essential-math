@@ -19,7 +19,7 @@ condition $y_0 = y(t_0)$. Then, going from $n = 0$, advance $t_n$ and $y_n$
 for a step size $\Delta t$
 
 \begin{align}
-y_{n+1} &= y_n + f(t_n, y_n) \\
+y_{n+1} &= y_n + f(t_n, y_n) \Delta t \\
 t_{n+1} &= t_n + \Delta t
 \end{align}
 

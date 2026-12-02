@@ -289,7 +289,7 @@ We evaluate the determinant:
 |\vv{A} - \lambda  \vv{I}|
 &= \begin{vmatrix}
 -\lambda & 1 \\
--1 & \lambda
+-1 & -\lambda
 \end{vmatrix} \\
 &= \lambda^2 + 1 = 0 \\
 \lambda_{1,2} = \pm i
@@ -301,7 +301,7 @@ For $\lambda_1 = i$:
 \vv{A} - \lambda_1 \vv{I}
 = \begin{bmatrix}
 -i & 1 \\
--1 & i
+-1 & -i
 \end{bmatrix}
 \to
 \begin{bmatrix}
@@ -439,7 +439,7 @@ First, find the eigenvalues:
 &= (\lambda - 3)(\lambda + 4) = 0
 \end{align}
 
-So, $\lambda_1 = 3$ and $\lambda_2 = -4$. For $\lambda_1 = 4$,
+So, $\lambda_1 = 3$ and $\lambda_2 = -4$. For $\lambda_1 = 3$,
 
 \begin{equation}
 \vv{A}-\lambda_1\vv{I} =

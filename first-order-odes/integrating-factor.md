@@ -145,7 +145,7 @@ flow rates
 \dot{n}_{{\rm A},\rm{in}} &= c_{{\rm f},{\rm A}} Q =
   c_{{\rm f},{\rm A}} \dot{q}t \\
 \dot{n}_{{\rm A},\rm{out}} &= \frac{n_{\rm A}}{V} Q =
-  \frac{n_{\rm A}}{V} \dot{q}
+  \frac{n_{\rm A}}{V} \dot{q}t
 \end{align}
 <!-- markdownlint-enable MD049 -->
 
@@ -328,7 +328,7 @@ F = \exp\left(\int \frac{-3}{x} \d{x}\right) = e^{-3\ln(x)} = x^{-3}
 Apply the integrating factor to the original ODE:
 
 \begin{align}
-x^{-3}(x^4+y^2) \d{x} - x^{-3}(xy) \d{y} &= 0 \\
+x^{3}(x^4+y^2) \d{x} - x^{-3}(xy) \d{y} &= 0 \\
 \left(x+\frac{y^2}{x^{-3}}\right) \d{x} - \frac{y}{x^2} \d{y} &= 0
 \end{align}
 
@@ -428,7 +428,7 @@ where *k* is an unknown function of *y*. Then, differentiate *f* with respect
 to *y* and compare to *Q*:
 
 \begin{align}
-\td{}{f}{x}{y} = x + k'(y) &= Q = x - e^{-y} \\
+\td{}{f}{y}{x} = x + k'(y) &= Q = x - e^{-y} \\
 k' &= -e^{-y}
 \end{align}
 
