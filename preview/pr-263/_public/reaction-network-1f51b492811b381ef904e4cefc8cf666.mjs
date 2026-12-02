@@ -35,18 +35,18 @@ function render({ model, el }) {
 
   datasets: [
      {
-        label: 'c_A',
+        label: 'A',
         borderColor: '#377eb8',
         pointRadius: 0,
      },
     {
-        label: 'c_B',
+        label: 'B',
         borderColor: '#e41a1c',
         pointRadius: 0,
      },
     {
-         label: 'c_C',
-        borderColor: '#4daf4a',
+         label: 'C',
+        borderColor: '#f68f08',
         pointRadius: 0,
     }
 ]},
