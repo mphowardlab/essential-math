@@ -2,7 +2,7 @@
 
 ## Definition
 
-We know that an ODE contains one or more derivatives of an unknown function of
+An ODE contains one or more derivatives of an unknown function of
 one variable.
 
 \begin{align}
@@ -10,7 +10,7 @@ y'&= 6y+3
 \end{align}
 
 A system of first order ODE incorporates *n* unknown variables and *n*
-expressions for those unknowns.
+ODEs for those unknowns.
 
 The general, explicit form of a system of first-order ODEs is:
 
@@ -29,7 +29,7 @@ vectors
 \vv{y}' = \vv{f}(t, \vv{y})
 \end{equation}
 
-where $y$ is the column vector of dependent variables, $f$ is the column
+where $\vv{y}$ is the column vector of dependent variables, $f$ is the column
 vector of right-hand side functions, and $\vv{y}'$ is a shorthand for the
 column vector of first derivatives of all dependent variables.
 
@@ -53,7 +53,7 @@ g' &= 5y+18g-4
 \end{align}
 
 The expression for $g'$ features two unknowns, $y$ and $g$. The ODE for $g'$ can
-not be solved with any previous techniques because it features two unknowns.
+not be solved with any previous techniques because it contains two unknowns.
 Because of this, we have to use different techniques to solve this system of
 first order ODE. In this module, we will learn how to solve for both $y$ and $g$
 simultaneously.
