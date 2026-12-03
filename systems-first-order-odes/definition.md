@@ -11,7 +11,7 @@ through a pump and recycled back to Tank 1.
 :align: center
 ```
 
-Eventually, the two concentrations should equalize, but how do they evolve to
+Eventually, the two concentrations should equalize, but how do they evolve
 over time? $c_1$ and $c_2$ can be modeled using unsteady mass balances. This
 is a *system* of first-order ODEs that can be solved simultaneously.
 

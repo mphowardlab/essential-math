@@ -105,8 +105,8 @@ The concentration after 1 minute is approximately 0.6 M.
 Determine $y_1(5)$ and $y_2(5)$ for
 
 \begin{align}
-y'_1 &= \frac{2}{3} y_1 - \frac{4}{3} y_1 y_2, & y(0) &= 1.5 \\
-y'_2 &= y_1 y_2 - y_2, & y(0) &= 1
+y'_1 &= \frac{2}{3} y_1 - \frac{4}{3} y_1 y_2, & y_1(0) &= 1.5 \\
+y'_2 &= y_1 y_2 - y_2, & y_2(0) &= 1
 \end{align}
 
 using the Euler method with $\Delta t = 0.5$.

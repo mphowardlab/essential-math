@@ -136,12 +136,12 @@ u' &= 4x & v' &= 15x^2
 
 finally giving
 
-<!--markdownlint-disable MD011 -->
+% <!--markdownlint-disable MD011 -->
 \begin{align}
 f'(x) &= (x+1)[(2x^2+5)(15x^2) + (5x^3-4)(4x)] \\
 &+ (2x^2+5)(5x^3-4)
 \end{align}
-<!--markdownlint-enable MD011 -->
+% <!--markdownlint-enable MD011 -->
 ```
 
 ```{dropdown}

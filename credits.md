@@ -17,6 +17,7 @@ This work (c) 2025-2026 is licensed under
 - Jinny Cha
 - Paine Cole
 - Kovar Coley
+- Mari Miles Dempsey
 - W. Kwabena Darko
 - Oscar Earhart
 - Sarah Eldridge

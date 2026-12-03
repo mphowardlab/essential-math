@@ -1,6 +1,6 @@
 # Linearity
 
-A system of first-oder ODEs is linear if it can be written in the form:
+A system of first-order ODEs is linear if it can be written in the form:
 
 \begin{equation}
 \vv{y}' = \vv{A}(t) \vv{y} + \vv{g}(t)

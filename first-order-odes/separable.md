@@ -220,13 +220,13 @@ Separate and integrate:
 \begin{align}
 y \frac{dy}{dx} &= -4x \\
 \int y \d{y} &= \int-4x \d{x} \\
--\frac{y^2}{2} &= -2x^2 + c \\
+\frac{y^2}{2} &= -2x^2 + c \\
 \end{align}
 
 Apply initial condition $y(0) = 3$:
 
 \begin{equation}
--\frac{9}{2} = c
+\frac{9}{2} = c
 \end{equation}
 
 so

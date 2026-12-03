@@ -322,7 +322,7 @@ example,
 For rational functions $f(x) = p(x) / q(x)$, divide by largest power of *x* in
 denominator:
 
-<!--markdownlint-disable MD013 -->
+% <!--markdownlint-disable MD013 -->
 \begin{equation}
 \lim_{x \to -\infty} \frac{11x + 2}{2x^3-1} =
   \lim_{x \to -\infty} \frac{ \dfrac{11x}{x^3} + \dfrac{2}{x^3} }{ \dfrac{2x^3}{x^3} + \dfrac{1}{x^3}}
@@ -334,15 +334,15 @@ denominator:
   \lim_{x \to \infty} \frac{ 5 + \dfrac{8}{x} - \dfrac{3}{x^2} }{ 3 + \dfrac{2}{x^2} } =
   \frac{5+0-0}{3 - 0} = \frac{5}{3}
 \end{equation}
-<!--markdownlint-enable MD013 -->
+% <!--markdownlint-enable MD013 -->
 
 Not all functions have limits at infinity. Some "blow up"!
 
-<!--markdownlint-disable MD013 -->
+% <!--markdownlint-disable MD013 -->
 \begin{equation}
 \lim_{x \to \infty} \frac{2x^2-3}{7x+4} = \lim_{x \to \infty} \frac{ 2x - \frac{3}{x} }{ 7 + \frac{4}{x} }
 \end{equation}
-<!--markdownlint-enable MD013 -->
+% <!--markdownlint-enable MD013 -->
 
 This limit does not exist. A helpful shortcut for rational polynomials: check
 coefficients of highest powers in numerator and denominator!
