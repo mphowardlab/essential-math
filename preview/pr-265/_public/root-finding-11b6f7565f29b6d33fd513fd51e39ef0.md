@@ -62,12 +62,12 @@ x &= \ln(x^3) = 3 \ln x = g(x)
 This method may still fail spectacularly! You can try to improve
 the stability of the method by slowly "mixing" solutions:
 
-<!-- markdownlint-disable MD037 -->
+% <!-- markdownlint-disable MD037 -->
 \begin{align}
 x_{n+1}^* &= g(x_n) \\
 x_{n+1} &= \alpha x_{n+1}^* + (1-\alpha) x_n
 \end{align}
-<!-- markdownlint-enable MD037 -->
+% <!-- markdownlint-enable MD037 -->
 
 where $\alpha$ is a mixing parameter. Smaller values of $\alpha$ mix more
 slowly, which can be more stable but also requires more iterations.

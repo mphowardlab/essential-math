@@ -9,14 +9,14 @@ y'' + a y' + b y = r(x)
 
 we can "guess" a solution as follows:
 
-<!-- markdownlint-disable MD013 -->
+% <!-- markdownlint-disable MD013 -->
 | $r$                            | $y_{\rm p}$                                             |
 |--------------------------------|---------------------------------------------------------|
 | $k e^{\gamma x}$               | $k e^{\gamma x}$                                        |
 | $k x^n (n=0,1,\ldots)$         | $k_n x^n + k_{n-1} x^{n-1} + \cdots + k_1 x + k_0$      |
 |$k e^{\alpha x} \cos{\omega x}$ | $e^{\alpha x}(k_1 \cos{\omega x} + k_2 \sin{\omega x})$ |
 |$k e^{\alpha x} \sin{\omega x}$ | $e^{\alpha x}(k_1 \cos{\omega x} + k_2 \sin{\omega x})$ |
-<!-- markdownlint-enable MD013 -->
+% <!-- markdownlint-enable MD013 -->
 
 - If *r* has multiple terms, add guesses for each together.
 - If the guess for $y_{\rm p}$ is a homogeneous solution $y_{\rm h}$, multiply

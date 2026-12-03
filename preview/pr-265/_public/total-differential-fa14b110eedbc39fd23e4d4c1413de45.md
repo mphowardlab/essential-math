@@ -138,7 +138,8 @@ y &= t^2
 
 Evaluate:
 
-<!--markdownlint-disable MD029 -->
+% <!--markdownlint-disable MD029 -->
+
 ```{exercise}
 :label: total-differential-sb-7
 $\displaystyle\td{}{f}{t}{u}$
@@ -171,4 +172,5 @@ $\displaystyle\td{}{f}{u}{t}$
 &= 2t\left[-4\sin(8ut+t^4)+4ut^3\right]
 \end{align}
 ```
-<!--markdownlint-enable MD029 -->
+
+% <!--markdownlint-enable MD029 -->

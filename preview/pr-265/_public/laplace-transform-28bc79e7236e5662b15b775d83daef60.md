@@ -161,7 +161,7 @@ y &=L^{-1}[Y]\\
   &=2e^t-1-t
 \end{align}
 
-<!-- markdownlint-disable MD013 -->
+% <!-- markdownlint-disable MD013 -->
 
 ## Example: Hormone level
 
@@ -257,7 +257,7 @@ The average concentration is:
 &+ \frac{1}{k} \left( \frac{A}{k} + \frac{Bk}{k^2 + (\pi/12)^2} \right) e^{-kt} \Biggr]_{12}^{24} \\
 &= \frac{A}{k} - \frac{1}{6} \frac{B}{k^2 + (\pi/12)^2} - \frac{1}{12}\left[\frac{A}{k^2} + \frac{B}{k^2 + (\pi/12)^2}\right] (e^{-12k} - e^{-24k})
 \end{align}
-<!-- markdownlint-enable MD013 -->
+% <!-- markdownlint-enable MD013 -->
 
 ## Skill builder problems
 

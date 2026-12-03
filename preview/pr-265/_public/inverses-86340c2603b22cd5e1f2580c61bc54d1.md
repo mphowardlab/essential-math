@@ -185,7 +185,7 @@ Gauss-Jordan elimination to solve directly:
 
 Solve:
 
-<!-- markdownlint-disable MD003 MD022 MD025 -->
+% <!-- markdownlint-disable MD003 MD022 MD025 -->
 \begin{equation}
 \vv{Q} = \vv{A}^{-1}{b} = \begin{bmatrix}
 0.261 & 0.035 & -0.012 \\
@@ -204,7 +204,7 @@ Solve:
 2.08
 \end{bmatrix}
 \end{equation}
-<!-- markdownlint-enable MD003 MD022 MD025 -->
+% <!-- markdownlint-enable MD003 MD022 MD025 -->
 
 This is close to the solution we found before, with some errors due to rounding.
 
