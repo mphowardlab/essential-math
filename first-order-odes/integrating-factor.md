@@ -140,31 +140,31 @@ $$
 Replace the molar flowrates with the equivalent concentrations and volumetric
 flow rates
 
-<!-- markdownlint-disable MD049 -->
+% <!-- markdownlint-disable MD049 -->
 \begin{align}
 \dot{n}_{{\rm A},\rm{in}} &= c_{{\rm f},{\rm A}} Q =
   c_{{\rm f},{\rm A}} \dot{q}t \\
 \dot{n}_{{\rm A},\rm{out}} &= \frac{n_{\rm A}}{V} Q =
   \frac{n_{\rm A}}{V} \dot{q}t
 \end{align}
-<!-- markdownlint-enable MD049 -->
+% <!-- markdownlint-enable MD049 -->
 
 so the initial value problem is
 
-<!-- markdownlint-disable MD049 -->
+% <!-- markdownlint-disable MD049 -->
 \begin{equation}
 \dot{n}_{\rm A} = c_{{\rm f},{\rm A}}\dot{q}t - \frac{n_{\rm A}}{V} \dot{q}t,
 \quad n_{\rm A}(0) = n_{{\rm A},0}
 \end{equation}
-<!-- markdownlint-enable MD049 -->
+% <!-- markdownlint-enable MD049 -->
 
 Rewrite in standard form
 
-<!-- markdownlint-disable MD049 -->
+% <!-- markdownlint-disable MD049 -->
 \begin{equation}
 \dot{n}_{A} + \left(\frac{\dot{q}t}{V}\right) n_{\rm A} = c_{{\rm f},{\rm A}} \dot{q}t
 \end{equation}
-<!-- markdownlint-enable MD049 -->
+% <!-- markdownlint-enable MD049 -->
 
 This is a linear first-order ODE with
 
@@ -249,7 +249,7 @@ to evaluate the second integral in the equation
 
 The general solution is:
 
-<!-- markdownlint-disable MD037 -->
+% <!-- markdownlint-disable MD037 -->
 \begin{align}
 c(t) &= \frac{1}{F} \left(\int F r \d{t} + c^* \right) \\
      &= \frac{A}{k} + \frac{B}{k^{2}+(\pi/12)^2}
@@ -257,16 +257,16 @@ c(t) &= \frac{1}{F} \left(\int F r \d{t} + c^* \right) \\
          + \frac{\pi}{12}\sin{\left(\frac{\pi t}{12}\right)}\Biggr] +
   c^* e^{-kt}
 \end{align}
-<!-- markdownlint-enable MD037 -->
+% <!-- markdownlint-enable MD037 -->
 
 Use the inital condition to evaluate the integration constant:
 
-<!-- markdownlint-disable MD037 -->
+% <!-- markdownlint-disable MD037 -->
 \begin{align}
 c(0) &= \frac{A}{k} + \frac{B}{k^{2}+(\pi/12)^2} k + c^* = c_0 \\
 c^* &= c_0 - \frac{A}{k} - \frac{B}{k^{2}+(\pi/12)^2} k
 \end{align}
-<!-- markdownlint-enable MD037 -->
+% <!-- markdownlint-enable MD037 -->
 
 The final solution is:
 
