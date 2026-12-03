@@ -17,7 +17,7 @@ Let's guess a solution of the form:
 Substituting in the ODE:
 
 \begin{align}
-\lambda e^{\lambda t} \vv{x} &= \vv{A} \vv{x} e^{\lambda t}\\
+\lambda e^{\lambda t} \vv{x} &= \vv{A} \left(e^{\lambda t} \vv{x}\right) \\
 \lambda \vv{x} &= \vv{A} \vv{x}
 \end{align}
 
@@ -363,7 +363,7 @@ will focus our discussion on only 2 x 2 systems.
   \vv{A} = \begin{bmatrix}a & b \\ c & d\end{bmatrix}
   \end{equation}
 
-  The orbit is clockwise if $b < c$ and counterclockwise if $c < b$.
+  The orbit is clockwise if $b < c$ and counterclockwise if $b > c$.
 
 - If the eigenvalues are real and repeated, $\lambda_1 = \lambda_2$:
 
@@ -493,8 +493,8 @@ To solve for the initial condition, form the augmented matrix for
 $\vv{X}\vv{c} = \vv{y}(0)$,
 
 \begin{align}
-\begin{bmatrix} 1 & 2 & 1 \\ 2 & -2 & 0 \end{bmatrix}
-\begin{matrix} \vphantom{R_1} \\ -R_1 \end{matrix}
+\begin{bmatrix} 1 & 1 & 1 \\ 2 & -2 & 0 \end{bmatrix}
+\begin{matrix} \vphantom{R_1} \\ -2R_1 \end{matrix}
 & \to \begin{bmatrix} 1 & 1 & 1 \\ 0 & -4 & -2 \end{bmatrix}
 \begin{matrix} \vphantom{R_1} \\ \div -4 \end{matrix} \\
 & \to \begin{bmatrix} 1 & 1 & 1 \\ 0 & 1 & \frac{1}{2} \end{bmatrix}
@@ -505,7 +505,7 @@ $\vv{X}\vv{c} = \vv{y}(0)$,
 so $c_1 = 1/2$ and $c_2 = 1/2$ and
 
 \begin{equation}
-\vv{y} = \frac{1}{2}e^{-6t} \begin{bmatrix} 1 \\ 2 \end{bmatrix} +
+\vv{y} = \frac{1}{2}e^{6t} \begin{bmatrix} 1 \\ 2 \end{bmatrix} +
     \frac{1}{2}e^{-6t} \begin{bmatrix} 1 \\ -2 \end{bmatrix}
 \end{equation}
 

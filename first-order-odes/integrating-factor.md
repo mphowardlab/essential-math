@@ -328,8 +328,8 @@ F = \exp\left(\int \frac{-3}{x} \d{x}\right) = e^{-3\ln(x)} = x^{-3}
 Apply the integrating factor to the original ODE:
 
 \begin{align}
-x^{3}(x^4+y^2) \d{x} - x^{-3}(xy) \d{y} &= 0 \\
-\left(x+\frac{y^2}{x^{-3}}\right) \d{x} - \frac{y}{x^2} \d{y} &= 0
+x^{-3}(x^4+y^2) \d{x} - x^{-3}(xy) \d{y} &= 0 \\
+\left(x+\frac{y^2}{x^3}\right) \d{x} - \frac{y}{x^2} \d{y} &= 0
 \end{align}
 
 Integrate the *Q* of our exact ODE with respect to *y*:
