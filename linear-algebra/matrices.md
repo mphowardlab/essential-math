@@ -60,7 +60,7 @@ such as **b**
 
 **b** is a 2-element column vector that is also a 2 x 1 matrix, while **c** is a
 3-element row vector that is also a 1 x 3 matrix. When referring to elements of
-a vector, it typical to only use one index
+a vector, it is typical to only use one index
 
 \begin{equation}
 \vv{b} = \begin{bmatrix} b_1 \\ b_2 \end{bmatrix} \qquad
@@ -117,7 +117,7 @@ longer course on linear algebra!
   size and all their corresponding elements are equal.
 
 - *Addition*: $\vv{C} = \vv{A} + \vv{B}$ is defined if **A** and **B** have the
-  samesize. Then, the matrix elements are added element-wise:
+  same size. Then, the matrix elements are added element-wise:
 
   \begin{equation}
   C_{ij} = A_{ij} + B_{ij}
@@ -210,7 +210,7 @@ Multiplying with a vector works the same!
 4 \times 1 + 0 \times 2 \\
 -6 \times 1 + -3 \times 2
 \end{bmatrix} \\
-&= \begin{bmatrix} 8 \\ 4 \\ -12 \end{bmatrix}
+&= \begin{bmatrix} 13 \\ 4 \\ -12 \end{bmatrix}
 \end{align}
 
 ```{topic} Rules of matrix multiplication
@@ -243,7 +243,7 @@ A matrix is called *symmetric* if $\vv{A}^{\rm T} = \vv{A}$.
 ```{topic} Rules for transposition
 - $(\vv{A}^{\rm T})^{\rm T} = \vv{A}$
 
-- $(\vv{A} + \vv{B})^{\rm T} = \vv{A}^{\rm T} + \vv{B}^{\rm T}$
+- $(\vv{A} + \vv{B})^{\rm T} = \vv{A}^{\rm T} \vv{B}^{\rm T}$
 
 - $(\vv{A}\vv{B})^{\rm T} = \vv{B}^{\rm T} + \vv{A}^{\rm T}$
 
@@ -400,11 +400,11 @@ $\vv{c}^{\rm T}\vv{A}$
 :class: dropdown
 \begin{align}
 \vv{c}^{\rm T} \vv{A}
-&= \begin{bmatrix} 0 & 2 & -1\end{bmatrix}
+&= \begin{bmatrix} 2 & 0 & -1\end{bmatrix}
     \begin{bmatrix} 0 & 2 \\ 2 & 4 \\ 1 &3 \end{bmatrix} \\
 &= \begin{bmatrix}
 2 \cdot 0 + 0 \cdot 2 + -1 \cdot 1 &
-2 \cdot 2 + 0 \cdot 4 \cdot -1 \cdot 3 \end{bmatrix} \\
+2 \cdot 2 + 0 \cdot 4 + -1 \cdot 3 \end{bmatrix} \\
 &= \begin{bmatrix} -1 & 1 \end{bmatrix}
 \end{align}
 ```

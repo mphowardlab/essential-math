@@ -205,7 +205,7 @@ f(x) &= 1 - \frac{1}{x} \\
 f'(x) &= \frac{1}{x^2}
 \end{align}
 
-With the qoutient rule, instead we recognize
+With the quotient rule, instead we recognize
 
 \begin{align}
 u &= x - 1 & v &= x \\
@@ -510,7 +510,7 @@ x(t) = x(0) \cos\left(\frac{2\pi t}{T}\right)
 where
 
 \begin{equation}
-T = \frac{1}{2\pi} \sqrt{\frac{m}{k}}
+T = \frac{1}2\pi \sqrt{\frac{m}{k}}
 \end{equation}
 
 ```{image} ./_images/oscillating-graph.png

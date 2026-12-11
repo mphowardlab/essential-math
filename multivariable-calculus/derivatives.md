@@ -63,7 +63,7 @@ For the example function given above, the first partial derivative with respect
 to $y$ is
 
 \begin{equation}
-\td{}{f}{x}{y} = -x^2 \sin y
+\td{}{f}{y}{x} = -x^2 \sin y
 \end{equation}
 
 So, the second (mixed) partial derivative with respect to *y* then *x* is
@@ -134,7 +134,7 @@ $\displaystyle\td{2}{f}{y}{x}$
 \td{2}{f}{y}{x} = -4y^2\cos(4x+y^2) - 2\sin(4x+y^2)
 \end{equation}
 
-(Differentiate #1.)
+(Differentiate #2.)
 ```
 
 ```{exercise}

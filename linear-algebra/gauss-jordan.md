@@ -547,7 +547,7 @@ Solve using Gauss-Jordan elimination
 Hence,
 
 \begin{align}
-x_1 - 3x_3 &= 20 \to & x_1 &= 3 x_3 + 20 \\
+x_1 + 3x_3 &= 20 \to & x_1 &= 20 - 3x_3 \\
 x_2 + x_3 &= 6 \to & x_2 &= x_3 + 6
 \end{align}
 

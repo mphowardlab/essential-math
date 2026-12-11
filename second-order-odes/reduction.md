@@ -46,7 +46,7 @@ y_2 &= \frac{1}{x^2} \int \left( \frac{1}{x^2} - \frac{1}{x} \right)\d{x} \\
 Absorbing the minus sign into the unknown coefficient, the general solution is:
 
 \begin{equation}
-y = c_1 x + c_2 (1 + \ln x)
+y = c_1 x + c_2 (1 + x \ln x)
 \end{equation}
 
 ## Skill builder problems
@@ -110,7 +110,7 @@ y'' - \frac{2x}{1-x^2}y' + \frac{2}{1-x^2}y = 0
 Now compute *u*
 
 \begin{align}
-u &= \frac{1}{y_{2}^2}e^{-\int p \d{x}} \\
+u &= \frac{1}{y_{1}^2}e^{-\int p \d{x}} \\
     &= \frac{1}{x^2} \exp\left(\int \frac{2x}{1-x^2} \d{x}\right) \\
     &= \frac{1}{x^2} \exp\left[-\ln(1 - x^2)\right] \\
     &= \frac{1}{x^2(1 - x^2)}

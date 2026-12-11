@@ -303,7 +303,7 @@ First, write in matrix form **Ax** = **b** with:
 \end{bmatrix}
 \end{equation}
 
-Then, evalaute $|\vv{A}|$ to check if an inverse exists:
+Then, evaluate $|\vv{A}|$ to check if an inverse exists:
 
 \begin{equation}
 |\vv{A}| = (1 \cdot 8) - (2 \cdot 4) = 0
@@ -381,7 +381,7 @@ then rearrange the rows
 0 & 4 & 6 & 0 & 1 & 0
 \end{bmatrix}
 \begin{matrix}
-\vphantom{R_1} \\ \vphantom{R_1} \\ -4 R_1
+\vphantom{R_1} \\ \vphantom{R_1} \\ -4 R_2
 \end{matrix} \\
 &\to \begin{bmatrix}
 1 & 1 & 1 & 0 & 0 & 1 \\

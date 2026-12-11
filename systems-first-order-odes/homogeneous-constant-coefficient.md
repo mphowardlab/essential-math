@@ -622,7 +622,7 @@ y_1 &= \cos 4 t \\
 y_2 &= -\sin 4t
 \end{align}
 
-The critial point is a center because the eigenvalues are purely imaginary.
+The critical point is a center because the eigenvalues are purely imaginary.
 ```
 
 ```{exercise}

@@ -5,7 +5,7 @@ don't want to! Numerical approximations to the solution can be very valuable in
 these cases.
 
 ````{topic} Euler's method
-To solve the the first-order ODE $y' = f(t, y)$, approximate $y(t)$ using a
+To solve the first-order ODE $y' = f(t, y)$, approximate $y(t)$ using a
 Taylor series:
 
 ```{math}
