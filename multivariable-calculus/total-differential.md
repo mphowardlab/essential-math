@@ -16,10 +16,10 @@ The total differential tells us how *f* will change in response to small
 changes in one or more of its variables. The expression above is for functions
 of two variables, but it generalizes immediately to more.
 
-The total differental can also be used to form other derivatives with respect
+The total differential can also be used to form other derivatives with respect
 to variables that *f* does not explicitly depend on. For example, suppose $x(t)$
 and $y(t)$ both depend on one variable $t$; then, *f* is effectively a function
-of only *t* through its dependencies on *x* and *y*. Its orderinary derivative
+of only *t* through its dependencies on *x* and *y*. Its ordinary derivative
 can be calculated using the total differential to apply the chain rule:
 
 \begin{equation}

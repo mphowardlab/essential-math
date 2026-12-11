@@ -148,7 +148,7 @@ y'' + 3y' + 2y = 30e^{2x}, \quad y(0) = 1, \quad y'(0) = 0
     so $\lambda_1 = -1$ and $\lambda_2 = -2$. Then,
 
     \begin{equation}
-    y_{\rm h} = c_1 e^{x} + c_2 e^{-2x}
+    y_{\rm h} = c_1 e^{-x} + c_2 e^{-2x}
     \end{equation}
 
 2. Find particular solution $y_{\rm p}$:
@@ -200,7 +200,7 @@ y'' + 3y' + 2y = 30e^{2x}, \quad y(0) = 1, \quad y'(0) = 0
 The final solution is:
 
 \begin{equation}
-y = -8e^{-x} + \frac{13}{2} e^{-2x} = \frac{5}{2} e^{2x}
+y = -8e^{-x} + \frac{13}{2} e^{-2x} + \frac{5}{2} e^{2x}
 \end{equation}
 ```
 
@@ -326,7 +326,7 @@ y'' - y' - 12y = 144x^3 + \frac{25}{2}, \quad y(0) = 5, \quad y'(0) = -1/2
     $k_3 = -13/2$, and $k_4 = 0$, so:
 
     \begin{equation}
-    y_{\rm p} = -12x_3 + 3x^2 - \frac{13}{2}x
+    y_{\rm p} = -12x^3 + 3x^2 - \frac{13}{2}x
     \end{equation}
 
 
@@ -336,7 +336,7 @@ y'' - y' - 12y = 144x^3 + \frac{25}{2}, \quad y(0) = 5, \quad y'(0) = -1/2
 
     \begin{align}
     y &= c_1 e^{4x} + c_2 e^{-3x} - 12x^3 + 3x^2 - \frac{13}{2}x \\
-    y' &= 4c_1 e^{4x} - 3c_2e^{-3X} - 36x^2 + 6x - \frac{13}{2}
+    y' &= 4c_1 e^{4x} - 3c_2e^{-3x} - 36x^2 + 6x - \frac{13}{2}
     \end{align}
 
     Plugging in the initial conditions:
@@ -351,7 +351,7 @@ y'' - y' - 12y = 144x^3 + \frac{25}{2}, \quad y(0) = 5, \quad y'(0) = -1/2
     \begin{align}
     \begin{bmatrix} 1 & 1 & 5 \\ 4 & -3 & 6 \end{bmatrix}
     \begin{matrix} \vphantom{R_1} \\ -4 R_1 \end{matrix}
-    &\to \begin{bmatrix} 1 & 1 & 5 \\ 0 & -7 & 14 \end{bmatrix}
+    &\to \begin{bmatrix} 1 & 1 & 5 \\ 0 & -7 & -14 \end{bmatrix}
     \begin{matrix} \vphantom{R_1} \\ \div -7 \end{matrix} \\
     &\to \begin{bmatrix} 1 & 1 & 5 \\ 0 & 1 & 2  \end{bmatrix}
     \begin{matrix} -R_2 \\ \vphantom{R_1} \end{matrix} \\

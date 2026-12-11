@@ -91,10 +91,10 @@ there. Derive an expression for $u_z(r)$.
 
 ---
 
-Make the substitution $v = r \d{u_z}/\d{r}$, then rearrangeso
+Make the substitution $v = r \d{u_z}/\d{r}$, then rearrange so
 
 \begin{align}
-\mu \frac{1}{r} \dd{}{v}{r} &= -\frac{\Delta P}{\mu L} \\
+\mu \frac{1}{r} \dd{}{v}{r} &= -\frac{\Delta P}{L} \\
 \int \d{v} &= \int -\frac{1}{\mu} \frac{\Delta P}{L} r \d{r} \\
 v &=  -\frac{1}{2\mu} \frac{\Delta P}{L} r^2 + c_1
 \end{align}

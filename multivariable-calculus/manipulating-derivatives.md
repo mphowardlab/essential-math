@@ -388,6 +388,6 @@ $\displaystyle\td{}{x}{y}{f}$
 -\frac{1}{(\partial y/\partial f)_x(\partial f/\partial x)_y} \\
 &= -\frac{(\partial f/\partial y)_x}{(\partial f/\partial x)_y} \\
 &= \frac{q}{p} \\
-&=\frac{2y\sin(4x+y^2)+x^2}{-4\sin(4x+y^2)+2xy}
+&=\frac{2y\sin(4x+y^2)-x^2}{-4\sin(4x+y^2)+2xy}
 \end{align}
 ```

@@ -378,7 +378,7 @@ so
 \int\frac{5+12x^2-x^3}{(x^2)(x-9)(x-1)} \d{x}
 & =\int\Biggl(\frac{50}{81}\frac{1}{x} + \frac{5}{9}\frac{1}{x^2} +
     \frac{31}{81}\frac{1}{x-9} - \frac{2}{x-1}\Biggr) \d{x} \\
-&= \frac{50}{81}\ln|x| - \frac{5}{9}\frac{1}{x} + \frac{31}{81}\ln|x-5| -
+&= \frac{50}{81}\ln|x| - \frac{5}{9}\frac{1}{x} + \frac{31}{81}\ln|x-9| -
     2\ln|x-1| + c
 \end{align}
 ```

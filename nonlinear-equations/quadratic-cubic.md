@@ -114,7 +114,7 @@ V'(x) = 12x^2 - 78x + 93.5 = 0
 The roots of this quadratic polynomial are:
 
 \begin{align}
-x &= \frac{78 \pm \sqrt{(-78)^2 - 4 \cdot 12 \cdot -93.5}}{2 \cdot 12} \\
+x &= \frac{78 \pm \sqrt{(-78)^2 - 4 \cdot 12 \cdot 93.5}}{2 \cdot 12} \\
   &= 1.59 ,\ 4.91
 \end{align}
 

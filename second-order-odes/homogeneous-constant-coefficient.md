@@ -195,7 +195,7 @@ y = (3-2x)e^{-x/2}
 
 ## Example: Spring and dashpot
 
-We are analyzing how the drag force affects the spring oscilations. This is a
+We are analyzing how the drag force affects the spring oscillations. This is a
 mechanics example, but models like this are also used for the rheology of
 viscoelastic materials.
 
@@ -263,7 +263,7 @@ a solid substrate at $x=L$ prevents any mass flux.
 At steady-state, the reactant concentration *c* can be modeled by:
 
 \begin{align}
-D \dd{2}{c}{x} -k c = 0, \quad  c(L) = c_0, \quad -D c'(0) = 0
+D \dd{2}{c}{x} -k c = 0, \quad  c(0) = c_0, \quad -D c'(L) = 0
 \end{align}
 
 where *D* is the reactant's diffusion coefficient and *k* is the reaction rate

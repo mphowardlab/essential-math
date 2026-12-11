@@ -79,7 +79,7 @@ T(-1) = T(1) = 1
 In standard form,
 
 \begin{equation}
-T'' = -q x \sin x
+T'' = -\frac{qx \sin x}{\alpha}
 \end{equation}
 
 1. Find homogeneous solution:
@@ -314,7 +314,7 @@ y = (2 x - 6) e^{2x} + (x^{2}+4x+6)e^{x}
 ```{exercise}
 :label: variation-of-parameters-sb-2
 \begin{equation}
-y'' + y = \csc x, \quad y(\pi/2), \quad y'(\pi/2) = 0
+y'' + y = \csc x, \quad y(\pi/2) = 0, \quad y'(\pi/2) = 0
 \end{equation}
 ```
 
@@ -330,7 +330,7 @@ y'' + y = \csc x, \quad y(\pi/2), \quad y'(\pi/2) = 0
     so $\lambda_{1,2} = \pm i$ and:
 
     \begin{equation}
-    y_{\rm h} = c_1 \cos x + c_2 \sin_x
+    y_{\rm h} = c_1 \cos x + c_2 \sin x
     \end{equation}
 
 2. Find particular solution $y_{\rm p}$:
@@ -352,7 +352,7 @@ y'' + y = \csc x, \quad y(\pi/2), \quad y'(\pi/2) = 0
     \begin{align}
     y_p &=  -\cos x \int \sin x\csc(x) \d{x} + \sin x\int \cos x\csc(x) \d{x} \\
         &= -\cos x \int \d{x} + \sin x \int \frac{\cos x}{\sin x} \d{x} \\
-        &= -x \cos x + \sin x \ln|x|
+        &= -x \cos x + \sin x \ln|\sin x|
     \end{align}
 
 

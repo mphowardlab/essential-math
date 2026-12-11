@@ -57,10 +57,10 @@ and the system of ODEs is:
 
 \begin{align}
 y_1' &= y_2, & y_1(0) &= 4 \\
-y_2' &= 2y_1 + -y_2, & y_2(0) &= -5
+y_2' &= 2y_1  -y_2, & y_2(0) &= -5
 \end{align}
 
-This system of ODES is in the form $\vv{y}' = \vv{A}\vv{y}$ with
+This system of ODEsS is in the form $\vv{y}' = \vv{A}\vv{y}$ with
 
 \begin{equation}
 \begin{bmatrix} 0 & 1 \\ 2 & -1\end{bmatrix}
@@ -129,7 +129,7 @@ which is consistent with direct differentiation of $y$.
 
 ## Example: Forced oscillator
 
-A mass *m* on a Hookean spring (constant *k*) is experiences both a drag force
+A mass *m* on a Hookean spring (constant *k*) experiences both a drag force
 (friction coefficient $\gamma$) and an oscillating external force
 $F \cos \omega t$. Its position *x* obeys the differential equation
 
@@ -183,7 +183,7 @@ so,
 y = 8 \sin x
 \end{equation}
 
-What if we needed to do this numerically? Try converting to system using
+What if we needed to do this numerically? Try converting to a system using
 $y_1 = y$ and $y_2 = y'$, so
 
 \begin{equation}
@@ -225,7 +225,7 @@ Formulate in a form suitable for numerical solution using the shooting method.
 
 ---
 
-First, rewrite as a system of first-order ODEs using $y_1 = c$ and $c_2 = c'$.
+First, rewrite as a system of first-order ODEs using $y_1 = c$ and $y_2 = c'$.
 The ODE is
 
 \begin{equation}
@@ -236,7 +236,7 @@ so
 
 \begin{align}
 y_1' &= y_2, & y_1(0) &= c_0 \\
-y_2' &= \frac{k}{D} y_1, & y_2(0) &= a
+y_2' &= \frac{k}{D} y_1^2, & y_2(0) &= a
 \end{align}
 
 where *a* is the unknown value of $y_2(0)$. Vary *a* until

@@ -22,9 +22,9 @@ prescribed at different points. BVPs are often associated with problems where
 the independent variable represents a spatial coordinate. Note that, unlike an
 IVP, a unique solution is not guaranteed for a BVP.
 
-## Homogenous linear second-order ODEs
+## Homogeneous linear second-order ODEs
 
-```{topic} Homogenous linear second-order ODEs
+```{topic} Homogenoeus linear second-order ODEs
 If a linear second-order ODE is homogeneous, $y'' + p(x) y' + q(x) y = 0$, its
 general solution is:
 
@@ -95,7 +95,7 @@ its general solution is:
 y = y_{\rm h} + y_{\rm p}
 \end{equation}
 
-where $y_{\rm h}$ is the general solution of the *homogenous* ODE
+where $y_{\rm h}$ is the general solution of the *homogeneous* ODE
 
 \begin{equation}
 y_{\rm h}'' + p(x) y_{\rm h}'+q(x) y_{\rm h} = 0

@@ -37,7 +37,7 @@ Then, guess $x_0 = 0$ and set up a table:
 | ... | ...   | ...      |
 | 51  | 0.653 | 0.6528   |
 
-At each iteration, $g(x_n)$ is used as the new $x_n$ until at $n = 5$, where
+At each iteration, $g(x_n)$ is used as the new $x_n$ until $n = 51$, where
 $x_n = 0.6530 \approx 0.6528 = g(x_n)$.
 
 Note that the choice of rearranging $f(x)$ is not unique, and some choices may
